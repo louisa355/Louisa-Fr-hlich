@@ -1,0 +1,7 @@
+{
+  "name": "Hildegart - Louisa's Voice Assistant",
+  "description": "A voice-activated assistant providing information about Louisa Fröhlich's career and skills using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
